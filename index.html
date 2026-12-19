@@ -1179,6 +1179,16 @@
           <p class="text-[11px] text-slate-600 line-clamp-2">${item.summary}</p>
           <div class="pt-1.5 flex items-center gap-2">
             <button type="button" data-hist-copy="${idx}" class="rounded-lg bg-white border border-slate-200 px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 cursor-pointer">Salin Naskah</button>
+            async function kirimKeBlob(arsip, files) {
+  if (!files || !files.length) return [];
+  const fd = new FormData();
+  fd.append('arsip', arsip || 'umum');
+  [...files].forEach((f) => fd.append('files', f));
+  const r = await fetch('/api/upload', { method: 'POST', body: fd });
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error || 'Gagal upload');
+  return d.files || [];
+}
             <a href="https://wa.me/${TARGET_WA_NUMBER}?text=${encodeURIComponent(item.narrative)}" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-emerald-800 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-emerald-700">Kirim Ulang WA</a>
           </div>
         </div>
