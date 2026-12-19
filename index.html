@@ -262,4 +262,1300 @@
                 <option value="Komisi Perempuan, Remaja & Keluarga">Komisi Perempuan, Remaja &amp; Keluarga</option>
                 <option value="Pengurus MUI Kelurahan Harapan Baru">MUI Kelurahan Harapan Baru</option>
                 <option value="Pengurus MUI Kelurahan Harapan Jaya">MUI Kelurahan Harapan Jaya</option>
-                <option value="Pengurus MUI Kelurahan Kaliabang Tengah">MUI Kelurahan Kaliabang Tengah</option
+                <option value="Pengurus MUI Kelurahan Kaliabang Tengah">MUI Kelurahan Kaliabang Tengah</option>
+                <option value="Pengurus MUI Kelurahan Marga Mulya">MUI Kelurahan Marga Mulya</option>
+                <option value="Pengurus MUI Kelurahan Perwira">MUI Kelurahan Perwira</option>
+                <option value="Pengurus MUI Kelurahan Teluk Pucung">MUI Kelurahan Teluk Pucung</option>
+                <option value="Mitra DKM / Majelis Taklim / Lembaga">Mitra DKM / Majelis Taklim / Lembaga</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <span class="block text-xs font-semibold text-slate-700 mb-2">Peruntukan Dokumentasi</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label id="label-class-public" class="relative flex items-start gap-3 rounded-xl border border-emerald-700/50 bg-emerald-50/60 p-3.5 cursor-pointer transition hover:bg-emerald-50">
+                <input type="radio" name="doc-classification" value="Publikasi Resmi" checked class="mt-0.5 text-emerald-700 focus:ring-emerald-600" />
+                <div>
+                  <span class="block text-xs font-bold text-emerald-950">Publikasi Berita &amp; Media Sosial</span>
+                  <span class="block text-[11px] text-slate-600 mt-0.5">Layak tayang di portal web &amp; Instagram</span>
+                </div>
+              </label>
+              <label id="label-class-internal" class="relative flex items-start gap-3 rounded-xl border border-slate-200 bg-slate-50/60 p-3.5 cursor-pointer transition hover:bg-slate-100/70">
+                <input type="radio" name="doc-classification" value="Arsip Internal" class="mt-0.5 text-amber-600 focus:ring-amber-600" />
+                <div>
+                  <span class="block text-xs font-bold text-slate-900">Arsip Internal / Terbatas</span>
+                  <span class="block text-[11px] text-slate-600 mt-0.5">Risalah rapat koordinasi internal MUI</span>
+                </div>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section id="sec-2" class="scroll-mt-20 sheet-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-100">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-700">Bagian 02</span>
+              <h2 class="font-display text-base sm:text-lg font-bold text-slate-900">Detail Kegiatan &amp; Informasi Kelembagaan</h2>
+            </div>
+            <span id="status-sec-2" class="rounded-md bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-500">Wajib</span>
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label for="event-title" class="block text-xs font-semibold text-slate-700 mb-1.5">Nama / Judul Lengkap Kegiatan <span class="text-rose-600">*</span></label>
+              <input type="text" id="event-title" placeholder="Contoh: Rapat Kerja & Pelantikan Pengurus MUI Kec. Bekasi Utara 2026–2031" class="field-control w-full rounded-xl px-3.5 py-2.5 text-sm text-slate-900" required />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+              <div>
+                <label for="event-category" class="block text-xs font-semibold text-slate-700 mb-1.5">Kategori Agenda</label>
+                <select id="event-category" class="field-control w-full rounded-xl px-3 py-2.5 text-sm text-slate-900">
+                  <option value="Rapat Kerja & Konsolidasi">Rapat Kerja &amp; Konsolidasi</option>
+                  <option value="Kajian & Sosialisasi Fatwa">Kajian &amp; Sosialisasi Fatwa</option>
+                  <option value="Safari Dakwah & Silaturahmi">Safari Dakwah &amp; Silaturahmi</option>
+                  <option value="Pelatihan & Literasi Umat">Pelatihan &amp; Literasi Umat</option>
+                  <option value="Bakti Sosial & Keumatan">Bakti Sosial &amp; Keumatan</option>
+                  <option value="Sinergi Lintas Sektoral">Sinergi Lintas Sektoral</option>
+                </select>
+              </div>
+              <div>
+                <label for="event-date" class="block text-xs font-semibold text-slate-700 mb-1.5">Tanggal Pelaksanaan <span class="text-rose-600">*</span></label>
+                <input type="date" id="event-date" class="field-control w-full rounded-xl px-3 py-2.5 text-sm text-slate-900" required />
+              </div>
+              <div>
+                <label for="event-time" class="block text-xs font-semibold text-slate-700 mb-1.5">Waktu (WIB)</label>
+                <input type="text" id="event-time" placeholder="20.30 – 22.00 WIB" class="field-control w-full rounded-xl px-3 py-2.5 text-sm text-slate-900" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+              <div class="sm:col-span-2">
+                <label for="event-location" class="block text-xs font-semibold text-slate-700 mb-1.5">Tempat / Lokasi Kegiatan <span class="text-rose-600">*</span></label>
+                <input type="text" id="event-location" placeholder="Contoh: Aula Kantor Kecamatan Bekasi Utara / Masjid Jami..." class="field-control w-full rounded-xl px-3.5 py-2.5 text-sm text-slate-900" required />
+              </div>
+              <div>
+                <label for="event-kelurahan" class="block text-xs font-semibold text-slate-700 mb-1.5">Wilayah Kelurahan</label>
+                <select id="event-kelurahan" class="field-control w-full rounded-xl px-3 py-2.5 text-sm text-slate-900">
+                  <option value="Kecamatan Bekasi Utara (Lintas Kelurahan)">Lintas Kelurahan</option>
+                  <option value="Kelurahan Harapan Baru">Harapan Baru</option>
+                  <option value="Kelurahan Harapan Jaya">Harapan Jaya</option>
+                  <option value="Kelurahan Kaliabang Tengah">Kaliabang Tengah</option>
+                  <option value="Kelurahan Marga Mulya">Marga Mulya</option>
+                  <option value="Kelurahan Perwira">Perwira</option>
+                  <option value="Kelurahan Teluk Pucung">Teluk Pucung</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section id="sec-3" class="scroll-mt-20 sheet-card rounded-2xl p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-100">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-700">Bagian 03</span>
+              <h2 class="font-display text-base sm:text-lg font-bold text-slate-900">Tokoh &amp; Unsur yang Hadir</h2>
+            </div>
+            <span id="selected-attendee-badge" class="rounded-md bg-emerald-50 border border-emerald-200 px-2.5 py-1 text-[11px] font-bold text-emerald-900">
+              1 Jabatan Dipilih
+            </span>
+          </div>
+
+          <div class="mb-4 flex items-center gap-2">
+            <div class="relative flex-1">
+              <svg class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+              <input type="text" id="attendee-filter-input" placeholder="Cari jabatan (misal: Ketua Umum, Litbang, Fatwa, Kelurahan)..." class="field-control w-full rounded-xl pl-8 pr-3 py-2 text-xs text-slate-800" />
+            </div>
+            <button type="button" id="btn-clear-attendees" class="shrink-0 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 px-3 py-2 text-xs font-semibold text-slate-600 transition cursor-pointer">
+              Bersihkan
+            </button>
+          </div>
+
+          <div id="attendee-chips-container" class="space-y-4"></div>
+
+          <div class="mt-4 pt-3.5 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div class="sm:col-span-2">
+              <label for="attendees-extra" class="block text-xs font-semibold text-slate-700 mb-1.5">Tokoh / Tamu Tambahan (Opsional)</label>
+              <input type="text" id="attendees-extra" placeholder="Nama narasumber tamu atau perwakilan ormas..." class="field-control w-full rounded-xl px-3.5 py-2 text-xs text-slate-900" />
+            </div>
+            <div>
+              <label for="attendees-count" class="block text-xs font-semibold text-slate-700 mb-1.5">Estimasi Peserta</label>
+              <input type="text" id="attendees-count" placeholder="Contoh: ± 45 jamaah" class="field-control w-full rounded-xl px-3.5 py-2 text-xs text-slate-900" />
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section id="sec-4" class="scroll-mt-20 sheet-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-100">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-700">Bagian 04</span>
+              <h2 class="font-display text-base sm:text-lg font-bold text-slate-900">Substansi Kegiatan &amp; Kutipan Kunci</h2>
+            </div>
+            <span id="status-sec-4" class="rounded-md bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-500">Wajib</span>
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label for="event-summary" class="block text-xs font-semibold text-slate-700 mb-1.5">Uraian Jalannya Kegiatan &amp; Hasil Kesepakatan <span class="text-rose-600">*</span></label>
+              <textarea id="event-summary" rows="4" placeholder="Tuliskan latar belakang acara, pokok pembahasan, dan keputusan utama secara ringkas dan jelas..." class="field-control w-full rounded-xl px-3.5 py-2.5 text-sm text-slate-900 leading-relaxed" required></textarea>
+            </div>
+
+            <div class="rounded-xl bg-amber-50/60 border border-amber-200/80 p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-amber-950">Kutipan Sambutan / Arahan Tokoh (Opsional)</span>
+                <span class="text-[10px] font-semibold uppercase tracking-wider text-amber-700">Penguat Naskah Rilis</span>
+              </div>
+              <input type="text" id="quote-speaker" placeholder="Nama & jabatan pemberi pernyataan (misal: Ust. Muhammad Bachtiar, Ketua Umum MUI Bekasi Utara)" class="w-full rounded-lg border border-amber-200 bg-white px-3 py-2 text-xs text-slate-900 focus:border-amber-500 focus:outline-none" />
+              <textarea id="quote-text" rows="2" placeholder="Tuliskan 1–2 kalimat pesan utama yang disampaikan..." class="w-full rounded-lg border border-amber-200 bg-white px-3 py-2 text-xs text-slate-900 focus:border-amber-500 focus:outline-none"></textarea>
+            </div>
+
+            <div>
+              <label for="event-followup" class="block text-xs font-semibold text-slate-700 mb-1.5">Rencana Tindak Lanjut (RTL) (Opsional)</label>
+              <input type="text" id="event-followup" placeholder="Contoh: Konsolidasi panitia raker 2 minggu sebelum pelantikan..." class="field-control w-full rounded-xl px-3.5 py-2.5 text-xs text-slate-900" />
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 5 -->
+        <section id="sec-5" class="scroll-mt-20 sheet-card rounded-2xl p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-100">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-700">Bagian 05</span>
+              <h2 class="font-display text-base sm:text-lg font-bold text-slate-900">Lampiran Media Dokumentasi</h2>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" id="btn-download-all-media" class="hidden rounded-lg bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-2.5 py-1 text-[11px] font-bold text-emerald-900 transition cursor-pointer">
+                Unduh Semua Foto
+              </button>
+              <span id="media-counter" class="rounded-md bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-600">0 / 6 File</span>
+            </div>
+          </div>
+
+          <label for="media-input" id="dropzone-label" class="group flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-slate-300 bg-slate-50/70 hover:border-emerald-600 hover:bg-emerald-50/30 p-6 text-center cursor-pointer transition">
+            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-white border border-slate-200 text-emerald-800 shadow-2xs group-hover:scale-105 transition">
+              <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            </div>
+            <p class="mt-2.5 text-xs sm:text-sm font-bold text-slate-800">Pilih atau Seret Foto / Video Dokumentasi</p>
+            <p class="text-[11px] text-slate-500 mt-0.5">Mendukung JPG, PNG, WEBP (kompresi otomatis) &amp; MP4/MOV</p>
+            <input type="file" id="media-input" accept="image/*,video/*" multiple class="hidden" />
+          </label>
+
+          <div id="media-preview-grid" class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+        </section>
+
+        <!-- Final Submit Action Card -->
+        <div class="hero-surface rounded-2xl p-5 sm:p-6 text-white shadow-lg border border-amber-400/30">
+          <div class="relative flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-widest text-amber-300">Finalisasi &amp; Pengiriman</span>
+              <p class="font-display text-base sm:text-lg font-bold text-white mt-0.5">Kirim ke WA Ketua Komisi (0813-8014-2362)</p>
+              <p class="text-xs text-emerald-200/85 mt-0.5">Foto otomatis diunggah ke storage &amp; tautannya dikirim ke WA.</p>
+            </div>
+            <button type="submit" id="btn-submit-wa" class="inline-flex items-center justify-center gap-2 rounded-xl bg-amber-400 hover:bg-amber-300 active:scale-[0.99] px-6 py-3.5 text-xs sm:text-sm font-extrabold text-slate-950 shadow-md transition cursor-pointer shrink-0">
+              <svg class="h-4 w-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>Kirim ke WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </form>
+
+      <!-- RIGHT: Editorial Desk Preview Sheet (5 Cols) -->
+      <aside id="preview-aside" class="scroll-mt-20 lg:col-span-5 lg:sticky lg:top-20 space-y-4">
+        <div class="sheet-card rounded-2xl overflow-hidden">
+          <!-- Desk Header -->
+          <div class="bg-slate-900 px-5 py-3.5 text-white flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+              <h3 class="font-display text-xs sm:text-sm font-bold tracking-tight">Lembar Pratinjau Redaksi</h3>
+            </div>
+            <span id="preview-ref-badge" class="rounded bg-white/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-amber-300">
+              #MUI-BU-DRAFT
+            </span>
+          </div>
+
+          <!-- Segmented Format Control -->
+          <div class="p-3 bg-slate-50 border-b border-slate-200/80">
+            <div class="grid grid-cols-2 rounded-xl bg-slate-200/70 p-1">
+              <button type="button" id="tab-btn-berita" class="rounded-lg bg-white py-1.5 px-3 text-xs font-bold text-slate-900 shadow-2xs transition cursor-pointer">
+                Rilis Publikasi
+              </button>
+              <button type="button" id="tab-btn-formal" class="rounded-lg py-1.5 px-3 text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer">
+                Risalah Resmi
+              </button>
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-5">
+            <div class="mb-3 flex items-center justify-between gap-2 text-xs">
+              <label class="inline-flex items-center gap-2 cursor-pointer select-none font-medium text-slate-700">
+                <input type="checkbox" id="toggle-manual-edit" class="rounded border-slate-300 text-emerald-700 focus:ring-emerald-600" />
+                <span>Sunting naskah secara manual</span>
+              </label>
+              <span id="preview-char-count" class="font-mono text-[11px] text-slate-400">0 kar</span>
+            </div>
+
+            <div id="manual-edit-banner" class="hidden mb-3 rounded-lg bg-amber-50 border border-amber-200 px-3 py-2 text-[11px] text-amber-900 flex items-center justify-between gap-2">
+              <span>Mode sunting manual aktif.</span>
+              <button type="button" id="btn-sync-back" class="font-bold underline text-amber-950 cursor-pointer">Kembalikan Otomatis</button>
+            </div>
+
+            <!-- Paper Preview Surface -->
+            <div class="rounded-xl border border-slate-200 overflow-hidden">
+              <div class="flex items-center justify-between bg-slate-50 border-b border-slate-200/80 px-3.5 py-2 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                <span>Naskah Terformat</span>
+                <span class="text-emerald-800">MUI Kec. Bekasi Utara</span>
+              </div>
+              <pre id="live-narrative-output" class="press-sheet p-4 max-h-[380px] overflow-y-auto whitespace-pre-wrap font-sans text-xs sm:text-[13px] leading-relaxed text-slate-800"></pre>
+              <textarea id="manual-narrative-editor" rows="15" class="hidden w-full p-4 bg-white font-sans text-xs sm:text-[13px] leading-relaxed text-slate-900 focus:outline-none"></textarea>
+            </div>
+
+            <!-- Utility Actions -->
+            <div class="mt-4 grid grid-cols-3 gap-2">
+              <button type="button" id="btn-copy-narrative" class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 py-2.5 px-2.5 text-xs font-bold text-slate-700 transition cursor-pointer">
+                <svg class="h-3.5 w-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                <span>Salin</span>
+              </button>
+              <button type="button" id="btn-download-txt" class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 py-2.5 px-2.5 text-xs font-bold text-slate-700 transition cursor-pointer">
+                <svg class="h-3.5 w-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0L8 8m4-4v12"/></svg>
+                <span>Unduh TXT</span>
+              </button>
+              <button type="button" id="btn-print-receipt" class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 hover:bg-emerald-100 py-2.5 px-2.5 text-xs font-bold text-emerald-900 transition cursor-pointer">
+                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+                <span>Cetak PDF</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Mobile Bottom Sticky Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-30 lg:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 py-2.5 shadow-lg">
+    <div class="mx-auto max-w-lg flex items-center gap-2.5">
+      <a href="#preview-aside" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 py-2.5 px-3 text-xs font-bold text-slate-800">
+        <span>Lihat Pratinjau</span>
+      </a>
+      <button type="button" id="btn-mobile-quick-submit" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-900 py-2.5 px-3 text-xs font-extrabold text-white shadow-xs">
+        <span>Kirim ke WA</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Confirmation & WhatsApp Dispatch Modal -->
+  <div id="dispatch-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-xs p-4">
+    <div class="w-full max-w-md rounded-2xl bg-white shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="bg-emerald-950 px-5 py-4 text-white flex items-center justify-between border-b border-amber-400/40">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-widest text-amber-300">Siap Dikirim</span>
+          <h4 class="font-display text-base font-bold text-white">Nomor Arsip <span id="modal-ref-code" class="font-mono text-amber-300"></span></h4>
+        </div>
+        <button type="button" id="btn-close-modal" class="rounded-lg p-1.5 text-emerald-300 hover:bg-white/10 hover:text-white cursor-pointer">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Naskah pelaporan telah tersalin ke papan klip dan tersimpan ke arsip perangkat. Tekan tombol di bawah untuk membuka chat WhatsApp tujuan (<strong class="text-slate-900">0813-8014-2362</strong>).
+        </p>
+
+        <div id="modal-media-note" class="hidden rounded-xl bg-amber-50 border border-amber-200 p-3 text-xs text-amber-950">
+          <strong>Status Lampiran (<span id="modal-media-count">0</span> File):</strong> Link unduhan foto/video sudah disisipkan langsung ke dalam naskah WhatsApp.
+        </div>
+
+        <div class="space-y-2 pt-1">
+          <a id="btn-open-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-800 hover:bg-emerald-700 py-3 px-4 text-xs sm:text-sm font-extrabold text-white shadow-sm transition">
+            <span>Buka WhatsApp Sekarang</span>
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+          <button type="button" id="btn-native-share" class="hidden w-full inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-50 hover:bg-slate-100 py-2.5 px-4 text-xs font-bold text-slate-800 transition cursor-pointer">
+            <span>Bagikan Teks + File Sekaligus (HP)</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local History Drawer Modal -->
+  <div id="history-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-xs p-4">
+    <div class="w-full max-w-lg rounded-2xl bg-white shadow-2xl border border-slate-200 overflow-hidden flex flex-col max-h-[82vh]">
+      <div class="bg-slate-900 px-5 py-4 text-white flex items-center justify-between">
+        <div>
+          <h4 class="font-display text-sm sm:text-base font-bold">Arsip Pelaporan Tersimpan</h4>
+          <p class="text-[11px] text-slate-400">Riwayat laporan pada peramban perangkat ini</p>
+        </div>
+        <button type="button" id="btn-close-history" class="rounded-lg p-1.5 text-slate-400 hover:bg-white/10 hover:text-white cursor-pointer">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="history-list-container" class="p-4 overflow-y-auto space-y-2.5 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-box" class="fixed bottom-16 lg:bottom-6 right-4 z-50 hidden max-w-sm rounded-xl bg-slate-900 text-white px-4 py-3 text-xs font-semibold shadow-xl border border-slate-700"></div>
+
+  <script>
+    const TARGET_WA_NUMBER = '6281380142362';
+    const STORAGE_KEY = 'muibekut_doc_reports_v2';
+
+    const PERSON_NAME_MAP = {
+      'Ketua Umum MUI Kec. Bekasi Utara': 'Ketua Umum MUI Kec. Bekasi Utara (Ust. Muhammad Bachtiar)',
+      'Sekretaris Umum MUI Kec. Bekasi Utara': 'Sekretaris Umum MUI Kec. Bekasi Utara',
+      'Bendahara Umum MUI Kec. Bekasi Utara': 'Bendahara Umum MUI Kec. Bekasi Utara',
+      'Dewan Pertimbangan MUI Kec. Bekasi Utara': 'Dewan Pertimbangan MUI Kec. Bekasi Utara',
+      'Pembina Komisi Litbang, Penerbitan & Media Massa': 'Pembina Komisi Litbang, Penerbitan & Media Massa (Ustd. Zian Zamani, M.Pd)',
+      'Ketua Komisi Litbang, Penerbitan & Media Massa': 'Ketua Komisi Litbang, Penerbitan & Media Massa (M. Taufik, CI)',
+      'Anggota Komisi Litbang (Ustd. Asep Saepullah)': 'Ustd. Asep Saepullah (Komisi Litbang, Penerbitan & Media Massa)',
+      'Anggota Komisi Litbang (Siswantoro, S.Si)': 'Siswantoro, S.Si (Komisi Litbang, Penerbitan & Media Massa)',
+      'Anggota Komisi Litbang (Muharrom)': 'Muharrom (Komisi Litbang, Penerbitan & Media Massa)',
+      'Anggota Komisi Litbang (Neneng Fauziyah)': 'Neneng Fauziyah (Komisi Litbang, Penerbitan & Media Massa)',
+      'Anggota Komisi Litbang (Irfan Wahyudin)': 'Irfan Wahyudin (Komisi Litbang, Penerbitan & Media Massa)'
+    };
+
+    const ATTENDEE_GROUPS = [
+      {
+        group: 'Dewan Pertimbangan & Pimpinan Harian (DPH)',
+        roles: [
+          'Ketua Umum MUI Kec. Bekasi Utara',
+          'Sekretaris Umum MUI Kec. Bekasi Utara',
+          'Bendahara Umum MUI Kec. Bekasi Utara',
+          'Dewan Pertimbangan MUI Kec. Bekasi Utara'
+        ]
+      },
+      {
+        group: 'Komisi Litbang, Penerbitan & Media Massa',
+        roles: [
+          'Pembina Komisi Litbang, Penerbitan & Media Massa',
+          'Ketua Komisi Litbang, Penerbitan & Media Massa',
+          'Anggota Komisi Litbang (Ustd. Asep Saepullah)',
+          'Anggota Komisi Litbang (Siswantoro, S.Si)',
+          'Anggota Komisi Litbang (Muharrom)',
+          'Anggota Komisi Litbang (Neneng Fauziyah)',
+          'Anggota Komisi Litbang (Irfan Wahyudin)'
+        ]
+      },
+      {
+        group: 'Jajaran Komisi-Komisi MUI Kec. Bekasi Utara',
+        roles: [
+          'Ketua Komisi Fatwa & Hukum Islam',
+          'Ketua Komisi Ukhuwah Islamiyah & Dakwah',
+          'Ketua Komisi Pendidikan & Kaderisasi Ulama',
+          'Ketua Komisi Pemberdayaan Ekonomi Umat',
+          'Ketua Komisi Perempuan, Remaja & Keluarga'
+        ]
+      },
+      {
+        group: 'MUI Kelurahan & Mitra Kewilayahan',
+        roles: [
+          'Pengurus MUI Kelurahan se-Bekasi Utara',
+          'Camat Bekasi Utara',
+          'Lurah Setempat',
+          'Ketua DKM / Pimpinan Majelis Taklim',
+          'Tokoh Masyarakat / Ormas Islam'
+        ]
+      }
+    ];
+
+    const state = {
+      selectedRoles: new Set(['Ketua Umum MUI Kec. Bekasi Utara']),
+      mediaItems: [],
+      activeTab: 'berita',
+      isManualEdit: false,
+      isVerified: false,
+      currentRefCode: ''
+    };
+
+    // DOM Elements
+    const reporterNameEl = document.getElementById('reporter-name');
+    const reporterRoleEl = document.getElementById('reporter-role');
+    const eventTitleEl = document.getElementById('event-title');
+    const eventCategoryEl = document.getElementById('event-category');
+    const eventDateEl = document.getElementById('event-date');
+    const eventTimeEl = document.getElementById('event-time');
+    const eventLocationEl = document.getElementById('event-location');
+    const eventKelurahanEl = document.getElementById('event-kelurahan');
+    const attendeesExtraEl = document.getElementById('attendees-extra');
+    const attendeesCountEl = document.getElementById('attendees-count');
+    const eventSummaryEl = document.getElementById('event-summary');
+    const quoteSpeakerEl = document.getElementById('quote-speaker');
+    const quoteTextEl = document.getElementById('quote-text');
+    const eventFollowupEl = document.getElementById('event-followup');
+
+    const liveOutputEl = document.getElementById('live-narrative-output');
+    const manualEditorEl = document.getElementById('manual-narrative-editor');
+    const toggleManualEditEl = document.getElementById('toggle-manual-edit');
+    const manualEditBannerEl = document.getElementById('manual-edit-banner');
+    const previewRefBadgeEl = document.getElementById('preview-ref-badge');
+    const previewCharCountEl = document.getElementById('preview-char-count');
+
+    function generateRefCode() {
+      const now = new Date();
+      const y = String(now.getFullYear()).slice(-2);
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      const rand = Math.floor(100 + Math.random() * 900);
+      return `MUI-BU-${y}${m}${d}-${rand}`;
+    }
+
+    function formatIndonesianDate(isoDate) {
+      if (!isoDate) return '[Tanggal Kegiatan]';
+      const days = ['Ahad', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+      const months = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+      const dt = new Date(isoDate + 'T00:00:00');
+      if (isNaN(dt.getTime())) return isoDate;
+      return `${days[dt.getDay()]}, ${dt.getDate()} ${months[dt.getMonth()]} ${dt.getFullYear()}`;
+    }
+
+    function formatBytes(bytes) {
+      if (!bytes) return '0 KB';
+      const k = 1024;
+      const sizes = ['B', 'KB', 'MB'];
+      const i = Math.floor(Math.log(bytes) / Math.log(k));
+      return parseFloat((bytes / Math.pow(k, i)).toFixed(1)) + ' ' + sizes[i];
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(box._timer);
+      box._timer = setTimeout(() => box.classList.add('hidden'), 3200);
+    }
+
+    function resolveAttendeeLabel(role) {
+      return PERSON_NAME_MAP[role] || role;
+    }
+
+    function getClassificationValue() {
+      const checked = document.querySelector('input[name="doc-classification"]:checked');
+      return checked ? checked.value : 'Publikasi Resmi';
+    }
+
+    function syncClassificationCardStyles() {
+      const isInternal = getClassificationValue() === 'Arsip Internal';
+      const pubLabel = document.getElementById('label-class-public');
+      const intLabel = document.getElementById('label-class-internal');
+      if (!pubLabel || !intLabel) return;
+
+      if (isInternal) {
+        intLabel.className = 'relative flex items-start gap-3 rounded-xl border border-amber-500/60 bg-amber-50/60 p-3.5 cursor-pointer transition hover:bg-amber-50';
+        pubLabel.className = 'relative flex items-start gap-3 rounded-xl border border-slate-200 bg-slate-50/60 p-3.5 cursor-pointer transition hover:bg-slate-100/70';
+      } else {
+        pubLabel.className = 'relative flex items-start gap-3 rounded-xl border border-emerald-700/50 bg-emerald-50/60 p-3.5 cursor-pointer transition hover:bg-emerald-50';
+        intLabel.className = 'relative flex items-start gap-3 rounded-xl border border-slate-200 bg-slate-50/60 p-3.5 cursor-pointer transition hover:bg-slate-100/70';
+      }
+    }
+
+    function renderAttendeeGroups(filterQuery = '') {
+      const container = document.getElementById('attendee-chips-container');
+      const q = filterQuery.trim().toLowerCase();
+      container.innerHTML = '';
+
+      let hasMatch = false;
+      ATTENDEE_GROUPS.forEach(grp => {
+        const filteredRoles = grp.roles.filter(r => r.toLowerCase().includes(q));
+        if (!filteredRoles.length) return;
+        hasMatch = true;
+
+        const block = document.createElement('div');
+        block.innerHTML = `<p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">${grp.group}</p>`;
+        const wrap = document.createElement('div');
+        wrap.className = 'flex flex-wrap gap-1.5';
+
+        filteredRoles.forEach(role => {
+          const active = state.selectedRoles.has(role);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = active
+            ? 'inline-flex items-center gap-1.5 rounded-lg bg-emerald-900 text-white border border-emerald-900 px-2.5 py-1.5 text-xs font-semibold shadow-2xs transition cursor-pointer'
+            : 'inline-flex items-center gap-1.5 rounded-lg bg-slate-50 hover:bg-emerald-50/70 text-slate-700 border border-slate-200 hover:border-emerald-300 px-2.5 py-1.5 text-xs font-medium transition cursor-pointer';
+          btn.innerHTML = active
+            ? `<span class="text-amber-300 font-bold">✓</span><span>${role}</span>`
+            : `<span class="text-slate-400">+</span><span>${role}</span>`;
+          btn.addEventListener('click', () => {
+            if (state.selectedRoles.has(role)) {
+              state.selectedRoles.delete(role);
+            } else {
+              state.selectedRoles.add(role);
+            }
+            renderAttendeeGroups(document.getElementById('attendee-filter-input').value);
+            updateLivePreview();
+          });
+          wrap.appendChild(btn);
+        });
+
+        block.appendChild(wrap);
+        container.appendChild(block);
+      });
+
+      if (!hasMatch) {
+        container.innerHTML = `<p class="text-xs text-slate-500 italic py-2">Tidak ditemukan jabatan yang cocok dengan kata kunci "${filterQuery}".</p>`;
+      }
+
+      document.getElementById('selected-attendee-badge').textContent = `${state.selectedRoles.size} Jabatan Dipilih`;
+    }
+
+    function updateCompleteness() {
+      const checks = [
+        reporterNameEl.value.trim().length > 0,
+        eventTitleEl.value.trim().length > 0,
+        eventDateEl.value.trim().length > 0,
+        eventLocationEl.value.trim().length > 0,
+        eventSummaryEl.value.trim().length > 0,
+        state.selectedRoles.size > 0 || attendeesExtraEl.value.trim().length > 0
+      ];
+      const passed = checks.filter(Boolean).length;
+      const pct = Math.round((passed / checks.length) * 100);
+      document.getElementById('completeness-bar').style.width = `${pct}%`;
+      document.getElementById('completeness-label').textContent = `${passed}/${checks.length}`;
+
+      const updateBadge = (id, ok) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (ok) {
+          el.textContent = '✓ Lengkap';
+          el.className = 'rounded-md bg-emerald-50 border border-emerald-200 px-2.5 py-1 text-[11px] font-bold text-emerald-800';
+        } else {
+          el.textContent = 'Wajib';
+          el.className = 'rounded-md bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-500';
+        }
+      };
+
+      updateBadge('status-sec-1', checks[0]);
+      updateBadge('status-sec-2', checks[1] && checks[2] && checks[3]);
+      updateBadge('status-sec-4', checks[4]);
+    }
+
+    function buildNarratives() {
+      const refCode = state.currentRefCode || 'MUI-BU-DRAFT';
+      const classification = getClassificationValue();
+      const isInternal = classification === 'Arsip Internal';
+      const reporter = reporterNameEl.value.trim() || '[Nama Pelapor]';
+      const role = reporterRoleEl.value;
+      const title = eventTitleEl.value.trim() || '[Judul Kegiatan]';
+      const category = eventCategoryEl.value;
+      const dateStr = formatIndonesianDate(eventDateEl.value);
+      const timeStr = eventTimeEl.value.trim() ? ` pukul ${eventTimeEl.value.trim()}` : '';
+      const location = eventLocationEl.value.trim() || '[Lokasi Kegiatan]';
+      const kelurahan = eventKelurahanEl.value;
+      const summary = eventSummaryEl.value.trim() || '[Uraian substansi kegiatan belum diisi.]';
+      const quoteSpeaker = quoteSpeakerEl.value.trim();
+      const quoteText = quoteTextEl.value.trim();
+      const followup = eventFollowupEl.value.trim();
+      const extraAttendees = attendeesExtraEl.value.trim();
+      const estCount = attendeesCountEl.value.trim();
+
+      const resolvedAttendees = Array.from(state.selectedRoles).map(resolveAttendeeLabel);
+      if (extraAttendees) resolvedAttendees.push(extraAttendees);
+      const attendeesText = resolvedAttendees.length
+        ? resolvedAttendees.join(', ')
+        : 'Jajaran pengurus dan unsur terkait';
+
+      const mediaLines = state.mediaItems.length
+        ? state.mediaItems.map((m, idx) => {
+            const coverTag = m.isCover ? ' [FOTO SAMPUL]' : '';
+            const cap = m.caption.trim() ? ` — ${m.caption.trim()}` : '';
+            const urlPart = m.uploadedUrl ? `\n   Link: ${m.uploadedUrl}` : '';
+            return `${idx + 1}. ${m.type === 'video' ? 'Video' : 'Foto'}${coverTag}: ${m.name}${cap}${urlPart}`;
+          }).join('\n')
+        : 'Belum ada lampiran media diunggah.';
+
+      const verifiedTag = state.isVerified ? ' [TERVERIFIKASI PENGURUS]' : '';
+      const statusHeader = isInternal ? '*[ARSIP INTERNAL / TERBATAS]*\n' : '*[SIAP PUBLIKASI — MUIBEKASIUTARA.ONLINE & @MUIBEKUT]*\n';
+
+      // 1. Draf Rilis Publikasi (Jurnalistik)
+      let newsText = `${statusHeader}*${title.toUpperCase()}*\n`;
+      newsText += `_No. Arsip: #${refCode}${verifiedTag}_\n\n`;
+      newsText += `*BEKASI UTARA* — Majelis Ulama Indonesia (MUI) Kecamatan Bekasi Utara menyelenggarakan kegiatan *${title}* pada ${dateStr}${timeStr}, bertempat di ${location} (${kelurahan}).\n\n`;
+      newsText += `Agenda yang termasuk dalam bidang ${category} ini dihadiri oleh ${attendeesText}${estCount ? ` dengan estimasi kehadiran sekitar ${estCount}` : ''}.\n\n`;
+      newsText += `${summary}\n\n`;
+
+      if (quoteText) {
+        const speakerLabel = quoteSpeaker ? `${quoteSpeaker} menyampaikan, ` : 'Dalam arahannya disampaikan bahwa, ';
+        newsText += `${speakerLabel}_"${quoteText}"_\n\n`;
+      }
+
+      if (followup) {
+        newsText += `*Rencana Tindak Lanjut:* ${followup}\n\n`;
+      }
+
+      newsText += `────────────────────\n`;
+      newsText += `*Dokumentasi (${state.mediaItems.length} File):*\n${mediaLines}\n\n`;
+      newsText += `_Dilaporkan oleh: ${reporter} (${role})_`;
+
+      // 2. Risalah Resmi (Berita Acara Arsip)
+      let formalText = `*LAPORAN DOKUMENTASI KEGIATAN RESMI*\n`;
+      formalText += `*MUI KECAMATAN BEKASI UTARA (2026–2031)*\n`;
+      formalText += `No. Registrasi: *#${refCode}* | Sifat: *${classification}*${verifiedTag}\n`;
+      formalText += `────────────────────\n\n`;
+      formalText += `*1. Nama Kegiatan:* ${title}\n`;
+      formalText += `*2. Bidang/Kategori:* ${category}\n`;
+      formalText += `*3. Hari & Tanggal:* ${dateStr}${timeStr}\n`;
+      formalText += `*4. Tempat:* ${location} (${kelurahan})\n`;
+      formalText += `*5. Tokoh & Unsur Hadir:* ${attendeesText}${estCount ? ` (${estCount})` : ''}\n\n`;
+      formalText += `*6. Uraian & Hasil Kegiatan:*\n${summary}\n\n`;
+
+      if (quoteText) {
+        formalText += `*7. Catatan Arahan/Kutipan:*\n"${quoteText}"${quoteSpeaker ? ` — _(${quoteSpeaker})_` : ''}\n\n`;
+      }
+      if (followup) {
+        formalText += `*8. Rencana Tindak Lanjut:*\n${followup}\n\n`;
+      }
+
+      formalText += `*Lampiran Dokumentasi (${state.mediaItems.length} File):*\n${mediaLines}\n\n`;
+      formalText += `────────────────────\n`;
+      formalText += `*Pelapor:* ${reporter}\n`;
+      formalText += `*Unsur:* ${role}`;
+
+      return { berita: newsText, formal: formalText };
+    }
+
+    function getActiveNarrativeText() {
+      if (state.isManualEdit) {
+        return manualEditorEl.value;
+      }
+      const narratives = buildNarratives();
+      return state.activeTab === 'berita' ? narratives.berita : narratives.formal;
+    }
+
+    function updateLivePreview() {
+      updateCompleteness();
+      previewRefBadgeEl.textContent = `#${state.currentRefCode || 'MUI-BU-DRAFT'}`;
+      const text = getActiveNarrativeText();
+      liveOutputEl.textContent = text;
+      if (!state.isManualEdit) {
+        manualEditorEl.value = text;
+      }
+      previewCharCountEl.textContent = `${text.length} kar`;
+    }
+
+    function syncManualEditorUI() {
+      if (state.isManualEdit) {
+        updateLivePreview();
+        manualEditorEl.value = liveOutputEl.textContent;
+        liveOutputEl.classList.add('hidden');
+        manualEditorEl.classList.remove('hidden');
+        manualEditBannerEl.classList.remove('hidden');
+      } else {
+        manualEditorEl.classList.add('hidden');
+        manualEditBannerEl.classList.add('hidden');
+        liveOutputEl.classList.remove('hidden');
+        updateLivePreview();
+      }
+    }
+
+    async function compressImageFile(file) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onload = () => {
+            const maxDim = 1280;
+            let w = img.width;
+            let h = img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w > h) {
+                h = Math.round((h * maxDim) / w);
+                w = maxDim;
+              } else {
+                w = Math.round((w * maxDim) / h);
+                h = maxDim;
+              }
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, w, h);
+            canvas.toBlob((blob) => {
+              const outBlob = blob || file;
+              const compressedFile = new File([outBlob], file.name.replace(/\.[^.]+$/, '.jpg'), { type: 'image/jpeg' });
+              resolve({
+                file: compressedFile,
+                previewUrl: URL.createObjectURL(outBlob),
+                sizeText: formatBytes(outBlob.size)
+              });
+            }, 'image/jpeg', 0.82);
+          };
+          img.onerror = () => resolve({ file, previewUrl: e.target.result, sizeText: formatBytes(file.size) });
+          img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handleFilesAdded(fileList) {
+      const files = Array.from(fileList || []);
+      if (!files.length) return;
+
+      const remaining = 6 - state.mediaItems.length;
+      if (remaining <= 0) {
+        showToast('Maksimal 6 lampiran media per laporan.');
+        return;
+      }
+
+      const slice = files.slice(0, remaining);
+      for (const f of slice) {
+        const isVideo = f.type.startsWith('video/');
+        if (isVideo) {
+          state.mediaItems.push({
+            id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now() + Math.random()),
+            name: f.name,
+            type: 'video',
+            file: f,
+            previewUrl: URL.createObjectURL(f),
+            uploadedUrl: '',
+            sizeText: formatBytes(f.size),
+            caption: '',
+            isCover: false
+          });
+        } else if (f.type.startsWith('image/')) {
+          const comp = await compressImageFile(f);
+          const hasCover = state.mediaItems.some(item => item.isCover);
+          state.mediaItems.push({
+            id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now() + Math.random()),
+            name: comp.file.name,
+            type: 'image',
+            file: comp.file,
+            previewUrl: comp.previewUrl,
+            uploadedUrl: '',
+            sizeText: comp.sizeText,
+            caption: '',
+            isCover: !hasCover
+          });
+        }
+      }
+
+      renderMediaList();
+      updateLivePreview();
+      showToast(`${slice.length} lampiran media berhasil ditambahkan.`);
+    }
+
+    function renderMediaList() {
+      const grid = document.getElementById('media-preview-grid');
+      const counter = document.getElementById('media-counter');
+      const dlAllBtn = document.getElementById('btn-download-all-media');
+
+      counter.textContent = `${state.mediaItems.length} / 6 File`;
+      const imageCount = state.mediaItems.filter(m => m.type === 'image').length;
+      if (imageCount > 0) {
+        dlAllBtn.classList.remove('hidden');
+      } else {
+        dlAllBtn.classList.add('hidden');
+      }
+
+      grid.innerHTML = '';
+      state.mediaItems.forEach((item, index) => {
+        const card = document.createElement('div');
+        card.className = 'rounded-xl border border-slate-200 bg-slate-50/70 p-2.5 space-y-2';
+
+        const thumbHtml = item.type === 'video'
+          ? `<video src="${item.previewUrl}" class="h-32 w-full rounded-lg object-cover bg-slate-900" muted></video>`
+          : `<img src="${item.previewUrl}" alt="${item.name}" class="h-32 w-full rounded-lg object-cover bg-slate-200" />`;
+
+        card.innerHTML = `
+          <div class="relative">
+            ${thumbHtml}
+            <span class="absolute top-2 left-2 rounded bg-slate-950/75 px-2 py-0.5 text-[10px] font-bold text-white">
+              #${index + 1} • ${item.sizeText}
+            </span>
+            ${item.isCover ? `<span class="absolute top-2 right-2 rounded bg-amber-400 px-2 py-0.5 text-[10px] font-extrabold text-slate-950 shadow-2xs">Foto Sampul</span>` : ''}
+          </div>
+          <input type="text" data-cap-id="${item.id}" value="${item.caption.replace(/"/g, '&quot;')}" placeholder="Keterangan foto/video (opsional)..." class="w-full rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs text-slate-800 focus:border-emerald-600 focus:outline-none" />
+          <div class="flex items-center justify-between gap-1.5 pt-0.5 text-[11px]">
+            ${item.type === 'image' && !item.isCover
+              ? `<button type="button" data-cover-id="${item.id}" class="font-semibold text-emerald-800 hover:underline cursor-pointer">Jadikan Sampul</button>`
+              : `<span></span>`}
+            <div class="flex items-center gap-2.5">
+              <a href="${item.uploadedUrl || item.previewUrl}" ${item.uploadedUrl ? 'target="_blank" rel="noopener noreferrer"' : `download="${item.name}"`} class="font-semibold text-slate-600 hover:text-slate-900">${item.uploadedUrl ? 'Buka Link' : 'Unduh'}</a>
+              <button type="button" data-del-id="${item.id}" class="font-semibold text-rose-600 hover:text-rose-800 cursor-pointer">Hapus</button>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+
+      grid.querySelectorAll('input[data-cap-id]').forEach(inp => {
+        inp.addEventListener('input', (e) => {
+          const target = state.mediaItems.find(m => m.id === e.target.dataset.capId);
+          if (target) {
+            target.caption = e.target.value;
+            updateLivePreview();
+          }
+        });
+      });
+
+      grid.querySelectorAll('button[data-cover-id]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const id = e.target.dataset.coverId;
+          state.mediaItems.forEach(m => { m.isCover = (m.id === id); });
+          renderMediaList();
+          updateLivePreview();
+        });
+      });
+
+      grid.querySelectorAll('button[data-del-id]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const id = e.target.dataset.delId;
+          const removed = state.mediaItems.find(m => m.id === id);
+          if (removed && removed.previewUrl && removed.previewUrl.startsWith('blob:')) {
+            URL.revokeObjectURL(removed.previewUrl);
+          }
+          state.mediaItems = state.mediaItems.filter(m => m.id !== id);
+          if (state.mediaItems.length && !state.mediaItems.some(m => m.isCover)) {
+            const firstImg = state.mediaItems.find(m => m.type === 'image');
+            if (firstImg) firstImg.isCover = true;
+          }
+          renderMediaList();
+          updateLivePreview();
+        });
+      });
+    }
+
+    function downloadAllCompressedPhotos() {
+      const images = state.mediaItems.filter(m => m.type === 'image');
+      if (!images.length) return;
+      images.forEach((img, idx) => {
+        setTimeout(() => {
+          const a = document.createElement('a');
+          a.href = img.previewUrl;
+          a.download = `${state.currentRefCode || 'MUIBEKUT'}_${idx + 1}_${img.name}`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+        }, idx * 220);
+      });
+      showToast(`Mengunduh ${images.length} foto terkompresi...`);
+    }
+
+    function copyTextToClipboard(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Naskah berhasil disalin ke clipboard.');
+      } catch (err) {
+        showToast('Gagal menyalin otomatis. Silakan salin manual.');
+      }
+      ta.remove();
+    }
+
+    function saveReportToHistory(record) {
+      try {
+        const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        existing.unshift(record);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(existing.slice(0, 25)));
+        renderHistoryList();
+      } catch (e) {}
+    }
+
+    async function kirimKeBlob(arsip, items) {
+      const pending = items.filter((m) => m.file && !m.uploadedUrl);
+      if (!pending.length) return [];
+
+      const fd = new FormData();
+      fd.append('arsip', arsip || 'umum');
+      pending.forEach((m) => fd.append('files', m.file));
+
+      const r = await fetch('/api/upload', { method: 'POST', body: fd });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) {
+        throw new Error(d.error || 'Gagal mengunggah file ke server');
+      }
+
+      const uploaded = d.files || [];
+      pending.forEach((m, idx) => {
+        if (uploaded[idx] && uploaded[idx].url) {
+          m.uploadedUrl = uploaded[idx].url;
+        }
+      });
+      return uploaded;
+    }
+
+    function renderHistoryList() {
+      const container = document.getElementById('history-list-container');
+      const countBadge = document.getElementById('history-count');
+      let list = [];
+      try {
+        list = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      } catch (e) {}
+
+      countBadge.textContent = list.length;
+      if (!list.length) {
+        container.innerHTML = `<p class="text-xs text-slate-500 text-center py-8">Belum ada riwayat laporan tersimpan di perangkat ini.</p>`;
+        return;
+      }
+
+      container.innerHTML = list.map((item, idx) => `
+        <div class="rounded-xl border border-slate-200 p-3.5 bg-slate-50/70 space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono text-[11px] font-bold text-emerald-800">#${item.refCode}</span>
+            <span class="text-[10px] text-slate-400">${item.savedAt}</span>
+          </div>
+          <p class="text-xs font-bold text-slate-900">${item.title}</p>
+          <p class="text-[11px] text-slate-600 line-clamp-2">${item.summary}</p>
+          <div class="pt-1.5 flex items-center gap-2">
+            <button type="button" data-hist-copy="${idx}" class="rounded-lg bg-white border border-slate-200 px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 cursor-pointer">Salin Naskah</button>
+            <a href="https://wa.me/${TARGET_WA_NUMBER}?text=${encodeURIComponent(item.narrative)}" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-emerald-800 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-emerald-700">Kirim Ulang WA</a>
+          </div>
+        </div>
+      `).join('');
+
+      container.querySelectorAll('button[data-hist-copy]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const item = list[Number(e.target.dataset.histCopy)];
+          if (item) copyTextToClipboard(item.narrative);
+        });
+      });
+    }
+
+    async function validateAndSubmit() {
+      const requiredFields = [reporterNameEl, eventTitleEl, eventDateEl, eventLocationEl, eventSummaryEl];
+      let firstInvalid = null;
+
+      requiredFields.forEach(el => {
+        el.classList.remove('input-error');
+        if (!el.value.trim()) {
+          el.classList.add('input-error');
+          if (!firstInvalid) firstInvalid = el;
+        }
+      });
+
+      if (firstInvalid) {
+        firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        firstInvalid.focus();
+        showToast('Mohon lengkapi kolom wajib yang ditandai merah.');
+        return;
+      }
+
+      if (!state.currentRefCode) {
+        state.currentRefCode = generateRefCode();
+      }
+
+      const submitBtn = document.getElementById('btn-submit-wa');
+      const mobileBtn = document.getElementById('btn-mobile-quick-submit');
+      const origDesktopText = submitBtn.innerHTML;
+      const origMobileText = mobileBtn.innerHTML;
+
+      if (state.mediaItems.some((m) => m.file && !m.uploadedUrl)) {
+        submitBtn.disabled = true;
+        mobileBtn.disabled = true;
+        submitBtn.innerHTML = '<span>Mengunggah dokumentasi...</span>';
+        mobileBtn.innerHTML = '<span>Mengunggah...</span>';
+        try {
+          await kirimKeBlob(state.currentRefCode, state.mediaItems);
+          renderMediaList();
+        } catch (err) {
+          showToast('Upload media gagal: ' + (err.message || 'coba lagi.'));
+        } finally {
+          submitBtn.disabled = false;
+          mobileBtn.disabled = false;
+          submitBtn.innerHTML = origDesktopText;
+          mobileBtn.innerHTML = origMobileText;
+        }
+      }
+
+      updateLivePreview();
+
+      const narrative = getActiveNarrativeText();
+      copyTextToClipboard(narrative);
+
+      saveReportToHistory({
+        refCode: state.currentRefCode,
+        title: eventTitleEl.value.trim(),
+        summary: eventSummaryEl.value.trim(),
+        narrative,
+        savedAt: new Date().toLocaleString('id-ID')
+      });
+
+      const waUrl = `https://wa.me/${TARGET_WA_NUMBER}?text=${encodeURIComponent(narrative)}`;
+      document.getElementById('modal-ref-code').textContent = `#${state.currentRefCode}`;
+      document.getElementById('btn-open-wa-link').href = waUrl;
+
+      const mediaNote = document.getElementById('modal-media-note');
+      if (state.mediaItems.length > 0) {
+        document.getElementById('modal-media-count').textContent = state.mediaItems.length;
+        mediaNote.classList.remove('hidden');
+      } else {
+        mediaNote.classList.add('hidden');
+      }
+
+      const shareBtn = document.getElementById('btn-native-share');
+      if (navigator.share) {
+        shareBtn.classList.remove('hidden');
+      } else {
+        shareBtn.classList.add('hidden');
+      }
+
+      const modal = document.getElementById('dispatch-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function printOfficialReceipt() {
+      const narrative = getActiveNarrativeText().replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const win = window.open('', '_blank', 'width=820,height=920');
+      if (!win) {
+        showToast('Pop-up diblokir peramban. Izinkan pop-up untuk mencetak PDF.');
+        return;
+      }
+      win.document.write(`
+        <!DOCTYPE html>
+        <html lang="id">
+        <head>
+          <meta charset="UTF-8" />
+          <title>Bukti Pelaporan #${state.currentRefCode}</title>
+          <style>
+            body { font-family: 'Segoe UI', Arial, sans-serif; color: #0f172a; padding: 36px; line-height: 1.6; }
+            .kop { display: flex; align-items: center; gap: 16px; border-bottom: 3px solid #064e3b; padding-bottom: 14px; margin-bottom: 20px; }
+            .kop h1 { font-size: 16px; margin: 0; color: #064e3b; text-transform: uppercase; }
+            .kop p { font-size: 12px; margin: 2px 0 0; color: #475569; }
+            .meta { font-size: 11px; color: #64748b; margin-bottom: 16px; }
+            pre { white-space: pre-wrap; font-family: inherit; font-size: 13px; background: #f8fafc; border: 1px solid #cbd5e1; padding: 20px; border-radius: 8px; }
+            .footer { margin-top: 28px; font-size: 11px; color: #64748b; text-align: right; }
+          </style>
+        </head>
+        <body>
+          <div class="kop">
+            <svg width="52" height="52" viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="54" fill="#064e3b" stroke="#d97706" stroke-width="5"/>
+              <rect x="33" y="33" width="54" height="54" rx="5" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+              <rect x="33" y="33" width="54" height="54" rx="5" transform="rotate(45 60 60)" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+              <path d="M60 32 L72 52 L66 72 L54 72 L48 52 Z" fill="#ffffff"/>
+            </svg>
+            <div>
+              <h1>Majelis Ulama Indonesia (MUI) Kecamatan Bekasi Utara</h1>
+              <p>Komisi Litbang, Penerbitan, dan Media Massa • Masa Khidmat 2026–2031</p>
+            </div>
+          </div>
+          <div class="meta">Nomor Registrasi Dokumentasi: <strong>#${state.currentRefCode}</strong> • Dicetak pada ${new Date().toLocaleString('id-ID')}</div>
+          <pre>${narrative}</pre>
+          <div class="footer">Dokumen dihasilkan melalui Portal Dokumentasi Resmi MUI Kec. Bekasi Utara</div>
+          <script>window.onload = function() { window.print(); };<\/script>
+        </body>
+        </html>
+      `);
+      win.document.close();
+    }
+
+    // Event Bindings
+    document.addEventListener('DOMContentLoaded', () => {
+      state.currentRefCode = generateRefCode();
+      eventDateEl.valueAsDate = new Date();
+      renderAttendeeGroups();
+      renderHistoryList();
+      updateLivePreview();
+
+      const liveInputs = [
+        reporterNameEl, reporterRoleEl, eventTitleEl, eventCategoryEl,
+        eventDateEl, eventTimeEl, eventLocationEl, eventKelurahanEl,
+        attendeesExtraEl, attendeesCountEl, eventSummaryEl,
+        quoteSpeakerEl, quoteTextEl, eventFollowupEl
+      ];
+      liveInputs.forEach(el => {
+        el.addEventListener('input', () => {
+          el.classList.remove('input-error');
+          updateLivePreview();
+        });
+        el.addEventListener('change', updateLivePreview);
+      });
+
+      document.querySelectorAll('input[name="doc-classification"]').forEach(r => {
+        r.addEventListener('change', () => {
+          syncClassificationCardStyles();
+          updateLivePreview();
+        });
+      });
+
+      document.getElementById('attendee-filter-input').addEventListener('input', (e) => {
+        renderAttendeeGroups(e.target.value);
+      });
+
+      document.getElementById('btn-clear-attendees').addEventListener('click', () => {
+        state.selectedRoles.clear();
+        renderAttendeeGroups(document.getElementById('attendee-filter-input').value);
+        updateLivePreview();
+      });
+
+      // Media Upload & Drag/Drop
+      const mediaInput = document.getElementById('media-input');
+      const dropzone = document.getElementById('dropzone-label');
+      mediaInput.addEventListener('change', (e) => {
+        handleFilesAdded(e.target.files);
+        e.target.value = '';
+      });
+      dropzone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        dropzone.classList.add('border-emerald-600', 'bg-emerald-50/50');
+      });
+      dropzone.addEventListener('dragleave', () => {
+        dropzone.classList.remove('border-emerald-600', 'bg-emerald-50/50');
+      });
+      dropzone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('border-emerald-600', 'bg-emerald-50/50');
+        handleFilesAdded(e.dataTransfer.files);
+      });
+
+      document.getElementById('btn-download-all-media').addEventListener('click', downloadAllCompressedPhotos);
+
+      // Tabs
+      const tabBerita = document.getElementById('tab-btn-berita');
+      const tabFormal = document.getElementById('tab-btn-formal');
+      tabBerita.addEventListener('click', () => {
+        state.activeTab = 'berita';
+        state.isManualEdit = false;
+        toggleManualEditEl.checked = false;
+        tabBerita.className = 'rounded-lg bg-white py-1.5 px-3 text-xs font-bold text-slate-900 shadow-2xs transition cursor-pointer';
+        tabFormal.className = 'rounded-lg py-1.5 px-3 text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer';
+        syncManualEditorUI();
+      });
+      tabFormal.addEventListener('click', () => {
+        state.activeTab = 'formal';
+        state.isManualEdit = false;
+        toggleManualEditEl.checked = false;
+        tabFormal.className = 'rounded-lg bg-white py-1.5 px-3 text-xs font-bold text-slate-900 shadow-2xs transition cursor-pointer';
+        tabBerita.className = 'rounded-lg py-1.5 px-3 text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer';
+        syncManualEditorUI();
+      });
+
+      // Manual Edit
+      toggleManualEditEl.addEventListener('change', (e) => {
+        state.isManualEdit = e.target.checked;
+        syncManualEditorUI();
+      });
+      manualEditorEl.addEventListener('input', () => {
+        previewCharCountEl.textContent = `${manualEditorEl.value.length} kar`;
+      });
+      document.getElementById('btn-sync-back').addEventListener('click', () => {
+        state.isManualEdit = false;
+        toggleManualEditEl.checked = false;
+        syncManualEditorUI();
+      });
+
+      // Utility Buttons
+      document.getElementById('btn-copy-narrative').addEventListener('click', () => {
+        copyTextToClipboard(getActiveNarrativeText());
+      });
+      document.getElementById('btn-download-txt').addEventListener('click', () => {
+        const blob = new Blob([getActiveNarrativeText()], { type: 'text/plain;charset=utf-8' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `${state.currentRefCode}.txt`;
+        a.click();
+      });
+      document.getElementById('btn-print-receipt').addEventListener('click', printOfficialReceipt);
+
+      // Passcode
+      document.getElementById('btn-toggle-passcode').addEventListener('click', () => {
+        document.getElementById('passcode-bar').classList.toggle('hidden');
+      });
+      document.getElementById('btn-verify-passcode').addEventListener('click', () => {
+        const val = document.getElementById('input-passcode').value.trim().toUpperCase();
+        if (val === 'MUIBEKUT26') {
+          state.isVerified = true;
+          document.getElementById('badge-verified').classList.remove('hidden');
+          document.getElementById('passcode-bar').classList.add('hidden');
+          updateLivePreview();
+          showToast('Status Pengurus Terverifikasi aktif.');
+        } else {
+          showToast('Kode akses tidak sesuai.');
+        }
+      });
+
+      // Sample & Reset
+      document.getElementById('btn-fill-sample').addEventListener('click', () => {
+        reporterNameEl.value = 'Ustd. Asep Saepullah';
+        reporterRoleEl.value = 'Pengurus Komisi Litbang, Penerbitan & Media Massa';
+        eventTitleEl.value = 'Rapat Konsolidasi & Pemetaan Program Kerja Komisi Litbang MUI Bekasi Utara';
+        eventCategoryEl.value = 'Rapat Kerja & Konsolidasi';
+        eventTimeEl.value = '20.30 – 22.00 WIB';
+        eventLocationEl.value = 'Jl. Muchtar Thabrani No. 51, Bekasi Utara';
+        eventKelurahanEl.value = 'Kelurahan Perwira';
+        state.selectedRoles = new Set([
+          'Pembina Komisi Litbang, Penerbitan & Media Massa',
+          'Ketua Komisi Litbang, Penerbitan & Media Massa',
+          'Anggota Komisi Litbang (Ustd. Asep Saepullah)',
+          'Anggota Komisi Litbang (Muharrom)',
+          'Anggota Komisi Litbang (Irfan Wahyudin)'
+        ]);
+        attendeesCountEl.value = '5 Pengurus Inti Komisi';
+        eventSummaryEl.value = 'Forum menyepakati penguatan syiar digital melalui optimalisasi portal muibekasiutara.online dan Instagram @muibekut, serta pola kontribusi konten kolektif dari seluruh pengurus untuk mendukung dokumentasi kegiatan kelembagaan.';
+        quoteSpeakerEl.value = 'Ustd. Zian Zamani, M.Pd (Pembina Komisi)';
+        quoteTextEl.value = 'Komisi Litbang dan Media harus menjadi poros komunikasi yang cair, sinergis, dan mampu merepresentasikan beragam unsur keumatan di Bekasi Utara.';
+        eventFollowupEl.value = 'Persiapan kepanitiaan Raker & Pelantikan pengurus bulan Januari mendatang.';
+        renderAttendeeGroups();
+        updateLivePreview();
+        showToast('Contoh data kegiatan berhasil dimuat.');
+      });
+
+      document.getElementById('btn-reset-form').addEventListener('click', () => {
+        state.mediaItems.forEach(m => {
+          if (m.previewUrl && m.previewUrl.startsWith('blob:')) {
+            URL.revokeObjectURL(m.previewUrl);
+          }
+        });
+        document.getElementById('report-form').reset();
+        document.querySelectorAll('.input-error').forEach(el => el.classList.remove('input-error'));
+        eventDateEl.valueAsDate = new Date();
+        state.selectedRoles = new Set(['Ketua Umum MUI Kec. Bekasi Utara']);
+        state.mediaItems = [];
+        state.isManualEdit = false;
+        state.currentRefCode = generateRefCode();
+        toggleManualEditEl.checked = false;
+        syncClassificationCardStyles();
+        renderAttendeeGroups();
+        renderMediaList();
+        syncManualEditorUI();
+        showToast('Formulir telah dibersihkan.');
+      });
+
+      // Form Submit & Modals
+      document.getElementById('report-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        validateAndSubmit();
+      });
+      document.getElementById('btn-mobile-quick-submit').addEventListener('click', validateAndSubmit);
+
+      document.getElementById('btn-close-modal').addEventListener('click', () => {
+        const modal = document.getElementById('dispatch-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      });
+
+      document.getElementById('btn-native-share').addEventListener('click', async () => {
+        const text = getActiveNarrativeText();
+        const files = state.mediaItems.map(m => m.file).filter(Boolean);
+        try {
+          if (files.length && navigator.canShare && navigator.canShare({ files })) {
+            await navigator.share({ title: eventTitleEl.value, text, files });
+          } else {
+            await navigator.share({ title: eventTitleEl.value, text });
+          }
+        } catch (err) {}
+      });
+
+      document.getElementById('btn-open-history').addEventListener('click', () => {
+        renderHistoryList();
+        const modal = document.getElementById('history-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      });
+      document.getElementById('btn-close-history').addEventListener('click', () => {
+        const modal = document.getElementById('history-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      });
+    });
+  </script>
+</body>
+</html>
